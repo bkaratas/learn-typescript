@@ -4,12 +4,12 @@ let val = "test";
 let num:number = 10;
 let isDone:boolean = false
 let und:undefined = undefined
-let arr:[] = []
+let arrs:[] = []
 let val2 = null; // Object
 let val3 = {}
 
 console.log(typeof val)  // String
-console.log(typeof arr)  // Object
+console.log(typeof arrs)  // Object
 
 // any - unknown
 
@@ -27,5 +27,10 @@ let unio: string | number = 10
 //! literal types
 
 let lite: "test2" | "test3" | "test4" = "test2" // It must take one of the values we give statically, it cannot take any other value.
+
+//! array
+
+let arrss: Array<number> // number:[]
+arrss = [1,2,3] 
 
 
